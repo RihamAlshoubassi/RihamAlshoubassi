@@ -30,4 +30,4 @@ I build mobile apps with Flutter and Firebase, turning Figma designs into pixel-
 
 ### Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Reham%20Alshoubassi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rehamalshoubassi/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Reham%20Alshoubassi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rihamalshoubassi/)
