@@ -1,4 +1,4 @@
-## Hi, I'm Reham 👋
+## Hi, I'm Riham 👋
 
 **Junior Mobile Developer (Flutter)** from Palestine, with an MBA in Artificial Intelligence.
 
