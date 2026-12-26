@@ -17,8 +17,8 @@ I build mobile apps with Flutter and Firebase, turning Figma designs into pixel-
 
 | Project | Description | Links |
 |---|---|---|
-| **Circle Fashion App** | Flutter app for shopping and donating clothes. English and Arabic (RTL), local storage, favorites, tests, and CI. | [Code](https://github.com/RehamAlshoubassi/circle-fashion-app) |
-| **Circle Fashion** | Sustainable fashion e-commerce website with a clothing donation program. Graduation project. | [Live demo](https://rehamalshoubassi.github.io/circle-fashion/) · [Code](https://github.com/RehamAlshoubassi/circle-fashion) |
+| **Circle Fashion App** | Flutter app for shopping and donating clothes. English and Arabic (RTL), local storage, favorites, tests, and CI. | [Code](https://github.com/RihamAlshoubassi/circle-fashion-app) |
+| **Circle Fashion** | Sustainable fashion e-commerce website with a clothing donation program. Graduation project. | [Live demo](https://rihamalshoubassi.github.io/circle-fashion/) · [Code](https://github.com/RihamAlshoubassi/circle-fashion) |
 
 ### Education & certifications
 
